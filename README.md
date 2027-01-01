@@ -12,4 +12,4 @@
 
 ---
 Mojang이나 Microsoft와 관계없는 팬 프로젝트예요.
-사용한 것: [go-webview2](https://github.com/jchv/go-webview2) (MIT), [go-winloader](https://github.com/jchv/go-winloader) (ISC), golang.org/x/sys (BSD-3-Clause), [갈무리](https://github.com/quiple/galmuri) (OFL-1.1)
+사용한 것: [go-webview2](https://github.com/jchv/go-webview2) (MIT), [go-winloader](https://github.com/jchv/go-winloader) (ISC), golang.org/x/sys (BSD-3-Clause), [갈무리](https://github.com/quiple/galmuri), [프리텐다드](https://github.com/orioncactus/pretendard) (OFL-1.1)
